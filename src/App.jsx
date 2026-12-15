@@ -75,19 +75,19 @@ const experience = [
   {
     company: 'Master Results',
     role: 'Desenvolvedor Full Stack · IA & Automação',
-    period: 'dez/2025 – atual',
+    period: 'dez/2025 – out/2026',
     text: 'Aplicações web com React, Next.js, Node.js e TypeScript; APIs REST com PostgreSQL e MySQL; IA para otimização de processos e geração de insights.',
   },
   {
     company: 'Master Results',
     role: 'Gerente de Automação',
-    period: 'out/2025 – atual',
+    period: 'out/2025 – out/2026',
     text: 'Liderança de iniciativas de inovação com IA, RPA e integrações de APIs para reduzir custos operacionais.',
   },
   {
     company: 'Master Results',
     role: 'Automation Developer',
-    period: 'ago/2025 – atual',
+    period: 'ago/2025 – out/2026',
     text: 'Agentes de IA para automação de atendimento e integração de plataformas via APIs.',
   },
   {
@@ -270,7 +270,7 @@ function About() {
   const highlights = [
     { value: '12+', label: 'projetos reais entregues' },
     { value: 'Full Stack', label: 'do banco de dados à interface' },
-    { value: 'IA', label: 'OpenAI, agentes e RPA em produção' },
+    { value: 'IA', label: 'OpenAI, agentes e RPA aplicados a negócios' },
   ]
   return (
     <section id="sobre" className="py-24">
@@ -283,8 +283,8 @@ function About() {
               construindo desde APIs REST e modelagem de dados até interfaces responsivas.
             </p>
             <p>
-              Na <span className="text-slate-200">Master Results</span>, lidero iniciativas de IA e automação com OpenAI,
-              agentes de IA e RPA para transformar fluxos de trabalho e reduzir custos operacionais.
+              Na <span className="text-slate-200">Master Results</span>, liderei iniciativas de IA e automação com OpenAI,
+              agentes de IA e RPA para transformar fluxos de trabalho e reduzir custos operacionais. Hoje busco uma nova oportunidade como Desenvolvedor Full Stack / IA e Automação.
             </p>
             <p>
               Sou formado em Análise e Desenvolvimento de Sistemas pela <span className="text-slate-200">UTFPR</span>, onde
